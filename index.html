@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ketan Patil | Computer Engineering Student</title>
+<meta name="description" content="Portfolio of Ketan Patil, SY Computer Engineering student.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Newsreader:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#eef2f7; --card:#ffffff; --ink:#14213d; --muted:#51607a;
+  --accent:#2347d8; --accent-soft:#dfe6fb; --line:#cdd6e6;
+}
+@media (prefers-color-scheme: dark){
+  :root{--paper:#0f1626; --card:#18223a; --ink:#eaf0ff; --muted:#a3b0cc; --accent:#8fa8ff; --accent-soft:#232f52; --line:#2c3a5f;}
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:'Newsreader',Georgia,serif;font-size:1.15rem;line-height:1.65}
+h1,h2,h3,nav,th{font-family:'Bricolage Grotesque',Arial,sans-serif}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+nav{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line);
+  display:flex;justify-content:center;flex-wrap:wrap;gap:6px 26px;padding:14px 20px;font-weight:500}
+nav a{color:var(--ink);text-decoration:none;padding:2px 0;border-bottom:2px solid transparent}
+nav a:hover{border-color:var(--accent)}
+
+.hero{max-width:1050px;margin:0 auto;padding:70px 24px 50px;display:grid;grid-template-columns:1.4fr 1fr;gap:50px;align-items:center}
+.hero h1{font-size:clamp(3rem,9vw,6.2rem);line-height:.95;font-weight:800;letter-spacing:-.03em}
+.hero h1 span{display:block;color:var(--accent)}
+.hero p.lead{margin-top:26px;max-width:34ch;color:var(--muted);font-size:1.3rem}
+.ids{margin-top:22px;display:flex;flex-wrap:wrap;gap:10px}
+.ids span{background:var(--accent-soft);color:var(--ink);padding:5px 14px;border-radius:99px;font:500 .95rem 'Bricolage Grotesque',Arial,sans-serif}
+.photo{justify-self:center;width:min(100%,330px);aspect-ratio:3/4;border-radius:200px 200px 16px 16px;overflow:hidden;
+  border:6px solid var(--card);box-shadow:14px 14px 0 var(--accent)}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+
+main{max-width:900px;margin:0 auto;padding:0 24px 40px}
+section{padding:42px 0;border-top:1px solid var(--line)}
+h2{font-size:2rem;font-weight:700;margin-bottom:18px;letter-spacing:-.01em}
+h3{font-size:1.2rem;margin-bottom:4px}
+p{max-width:68ch}
+
+table{width:100%;border-collapse:collapse;background:var(--card);font-size:1rem}
+th,td{padding:12px 14px;text-align:left;border:1px solid var(--line)}
+th{background:var(--ink);color:var(--paper)}
+.scroll{overflow-x:auto}
+
+.skills{list-style:none;display:flex;flex-wrap:wrap;gap:10px}
+.skills li{background:var(--card);border:1px solid var(--line);padding:6px 16px;border-radius:8px;font:500 1rem 'Bricolage Grotesque',Arial,sans-serif}
+
+.projects{display:grid;gap:16px}
+.project{background:var(--card);border-left:6px solid var(--accent);padding:18px 22px}
+.project p{color:var(--muted);font-size:1.05rem}
+
+dl{display:grid;grid-template-columns:max-content 1fr;gap:8px 24px}
+dt{font:700 1rem 'Bricolage Grotesque',Arial,sans-serif}
+
+footer{background:var(--ink);color:var(--paper);text-align:center;padding:22px;font-size:1rem}
+
+@media (max-width:768px){
+  .hero{grid-template-columns:1fr;padding-top:40px;gap:40px;text-align:left}
+  .photo{order:-1;justify-self:start;width:220px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <a href="#about">About</a>
+  <a href="#education">Education</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#internship">Internship</a>
+  <a href="#certifications">Certifications</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<header class="hero">
+  <div>
+    <h1>Ketan <span>Patil</span></h1>
+    <p class="lead">Computer Engineering student learning to build useful things for the web.</p>
+    <div class="ids">
+      <span>Class SYCM3</span>
+      <span>Roll No 41</span>
+      <span>PRN 125BTCM1110</span>
+    </div>
+  </div>
+  <div class="photo"><img src="profile.jpg" alt="Portrait of Ketan Patil"></div>
+</header>
+
+<main>
+  <section id="about">
+    <h2>About me</h2>
+    <p>I am a second-year Computer Engineering student interested in web development, programming and software development. I like learning new tools and turning them into small, working projects.</p>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="scroll">
+      <table>
+        <tr><th>Qualification</th><th>Institute</th><th>Year</th><th>Score</th></tr>
+        <tr><td>B.Tech Computer Engineering (SY)</td><td>Your college name</td><td>Expected 2028</td><td>Add CGPA</td></tr>
+        <tr><td>HSC</td><td>Your junior college</td><td>Add year</td><td>Add %</td></tr>
+        <tr><td>SSC</td><td>Your school</td><td>Add year</td><td>Add %</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Technical skills</h2>
+    <ul class="skills">
+      <li>HTML</li><li>CSS</li><li>Git &amp; GitHub</li><li>Python</li><li>Java</li><li>SQL</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <article class="project">
+        <h3><a href="department.html">Computer Engineering Department Website</a></h3>
+        <p>A responsive department site with faculty, labs, syllabus, achievements and placements, deployed on GitHub Pages.</p>
+      </article>
+      <article class="project">
+        <h3>Personal Portfolio</h3>
+        <p>This site: a responsive portfolio built with HTML and CSS, with a light and dark theme.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="internship">
+    <h2>Internship</h2>
+    <p>Add your internship here, for example: completed a 4-week Web Development internship at Company Name.</p>
+  </section>
+
+  <section id="certifications">
+    <h2>Certifications</h2>
+    <ul class="skills">
+      <li>Python Programming</li><li>Web Development</li><li>Cloud Computing Fundamentals</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <dl>
+      <dt>Email</dt><dd><a href="mailto:yourname@email.com">yourname@email.com</a></dd>
+      <dt>Phone</dt><dd>+91 00000 00000</dd>
+      <dt>GitHub</dt><dd><a href="https://github.com/your-username">github.com/your-username</a></dd>
+    </dl>
+  </section>
+</main>
+
+<footer>© 2026 Ketan Patil · SYCM3 · Roll No 41</footer>
+</body>
+</html>
